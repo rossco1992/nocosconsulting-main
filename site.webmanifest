@@ -1,0 +1,22 @@
+{
+  "name": "Nocos Consulting",
+  "short_name": "Nocos",
+  "description": "Tech consulting for small businesses in Monmouth County, NJ — websites, apps, SEO, and AI search rankings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1a2f",
+  "theme_color": "#0a1a2f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
