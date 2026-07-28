@@ -1,0 +1,18 @@
+# Netlify configuration for Nocos Consulting (static site)
+# The site is plain HTML/CSS/JS at the repo root — no build step.
+
+[build]
+  publish = "."
+  command = ""
+
+# Serve the custom 404 page for unknown paths
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# Sensible caching for static assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
