@@ -29,7 +29,7 @@
 
   // Reveal-on-scroll animation
   var revealTargets = document.querySelectorAll(
-    ".service-card, .process-step, .testimonial-card, .faq details, .contact-copy, .contact-form-card, .section-head, .value-card"
+    ".service-card, .process-step, .testimonial-card, .testimonial-feature, .faq details, .contact-copy, .contact-form-card, .section-head, .value-card"
   );
 
   if ("IntersectionObserver" in window && revealTargets.length) {

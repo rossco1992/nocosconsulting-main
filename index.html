@@ -48,7 +48,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Actor&display=swap" rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/assets/css/styles.css?v=4" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=5" />
 
   <!-- Structured Data: LocalBusiness / ProfessionalService -->
   <script type="application/ld+json">
@@ -91,7 +91,13 @@
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App Development" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Search Engine Optimization (SEO)" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Search Ranking Optimization (AEO)" } }
-    ]
+    ],
+    "review": {
+      "@type": "Review",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "author": { "@type": "Person", "name": "Sam" },
+      "reviewBody": "Working with Nocos Consulting was one of the best investments I've made for my business. They built a beautiful, professional website that truly captures the heart of A Sam with a Plan and makes it easy for couples to learn about my services. Beyond the design, they also optimized my website for SEO, helping me rank higher for wedding planning searches and bringing in more qualified inquiries. Their expertise, communication, and attention to detail made the entire process seamless. I highly recommend Nocos Consulting to anyone looking to grow their business online."
+    }
   }
   </script>
 
@@ -320,8 +326,9 @@
       <div class="modal-inner">
         <button type="button" class="modal-close" aria-label="Close">&times;</button>
         <span class="pill">Website Development</span>
-        <h3 id="modal-website-dev-title">Portfolio coming soon</h3>
-        <p>We're putting together case studies from recent website builds. Check back soon, or ask us directly for examples of our work.</p>
+        <h3 id="modal-website-dev-title">A Sam with a Plan</h3>
+        <p>A custom website for a wedding planning business, built to capture the feel of the brand and make it easy for couples to learn about the services offered. Site launching soon — in the meantime, here's what the owner had to say:</p>
+        <blockquote style="font-style: italic; color: var(--muted-foreground); border-left: 2px solid var(--border-strong); padding-left: 16px; margin: 16px 0;">"They built a beautiful, professional website that truly captures the heart of A Sam with a Plan and makes it easy for couples to learn about my services." &mdash; Sam, Owner</blockquote>
         <a class="btn btn-outline" href="#contact">Ask about our work</a>
       </div>
     </dialog>
@@ -345,8 +352,9 @@
       <div class="modal-inner">
         <button type="button" class="modal-close" aria-label="Close">&times;</button>
         <span class="pill">Search Engine Optimization</span>
-        <h3 id="modal-seo-title">Portfolio coming soon</h3>
-        <p>We're putting together case studies from recent SEO work. Check back soon, or ask us directly for examples of our results.</p>
+        <h3 id="modal-seo-title">A Sam with a Plan</h3>
+        <p>Alongside the website build, we optimized the site for search so the business ranks higher for wedding planning searches and brings in more qualified inquiries — directly from the owner:</p>
+        <blockquote style="font-style: italic; color: var(--muted-foreground); border-left: 2px solid var(--border-strong); padding-left: 16px; margin: 16px 0;">"They also optimized my website for SEO, helping me rank higher for wedding planning searches and bringing in more qualified inquiries." &mdash; Sam, Owner</blockquote>
         <a class="btn btn-outline" href="#contact">Ask about our work</a>
       </div>
     </dialog>
@@ -443,67 +451,26 @@
         <header class="section-head">
           <p class="pill">Client Success Stories</p>
           <h2 id="testimonials-title">What Our Clients Say</h2>
-          <p>We're just getting started collecting stories from clients — this section is ready for real testimonials as they come in.</p>
+          <p>We're just getting started collecting stories from clients — here's one to start.</p>
         </header>
 
-        <div class="testimonial-grid">
-          <article class="card testimonial-card">
-            <span class="pill-todo">Placeholder</span>
-            <div class="stars" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+        <article class="card testimonial-feature">
+          <div class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
+          </div>
+          <blockquote>Working with Nocos Consulting was one of the best investments I've made for my business. They built a beautiful, professional website that truly captures the heart of A Sam with a Plan and makes it easy for couples to learn about my services. Beyond the design, they also optimized my website for SEO, helping me rank higher for wedding planning searches and bringing in more qualified inquiries. Their expertise, communication, and attention to detail made the entire process seamless. I highly recommend Nocos Consulting to anyone looking to grow their business online.</blockquote>
+          <div class="testimonial-person">
+            <span class="avatar-placeholder">S</span>
+            <div>
+              <strong>Sam</strong>
+              <span>Owner, A Sam with a Plan</span>
             </div>
-            <blockquote>Client testimonial coming soon — this space is reserved for real feedback.</blockquote>
-            <div class="testimonial-person">
-              <span class="avatar-placeholder">?</span>
-              <div>
-                <strong>Client name</strong>
-                <span>Role, Company</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card testimonial-card">
-            <span class="pill-todo">Placeholder</span>
-            <div class="stars" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-            </div>
-            <blockquote>Client testimonial coming soon — this space is reserved for real feedback.</blockquote>
-            <div class="testimonial-person">
-              <span class="avatar-placeholder">?</span>
-              <div>
-                <strong>Client name</strong>
-                <span>Role, Company</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card testimonial-card">
-            <span class="pill-todo">Placeholder</span>
-            <div class="stars" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"></polygon></svg>
-            </div>
-            <blockquote>Client testimonial coming soon — this space is reserved for real feedback.</blockquote>
-            <div class="testimonial-person">
-              <span class="avatar-placeholder">?</span>
-              <div>
-                <strong>Client name</strong>
-                <span>Role, Company</span>
-              </div>
-            </div>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -695,6 +662,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js?v=4" defer></script>
+  <script src="/assets/js/main.js?v=5" defer></script>
 </body>
 </html>
