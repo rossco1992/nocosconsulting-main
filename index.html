@@ -236,7 +236,7 @@
         </header>
 
         <div class="service-grid">
-          <article class="card service-card">
+          <button type="button" class="card service-card" data-modal="modal-website-dev" aria-haspopup="dialog">
             <div class="icon-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
             </div>
@@ -247,9 +247,10 @@
               <li>Performance</li>
               <li>SEO foundations</li>
             </ul>
-          </article>
+            <span class="service-cta">View our work <span aria-hidden="true">&rarr;</span></span>
+          </button>
 
-          <article class="card service-card">
+          <button type="button" class="card service-card" data-modal="modal-app-dev" aria-haspopup="dialog">
             <div class="icon-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
             </div>
@@ -260,9 +261,10 @@
               <li>Integrations</li>
               <li>Automation</li>
             </ul>
-          </article>
+            <span class="service-cta">View our work <span aria-hidden="true">&rarr;</span></span>
+          </button>
 
-          <article class="card service-card">
+          <button type="button" class="card service-card" data-modal="modal-seo" aria-haspopup="dialog">
             <div class="icon-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
             </div>
@@ -273,9 +275,10 @@
               <li>Keyword strategy</li>
               <li>Google Business</li>
             </ul>
-          </article>
+            <span class="service-cta">View our work <span aria-hidden="true">&rarr;</span></span>
+          </button>
 
-          <article class="card service-card">
+          <button type="button" class="card service-card" data-modal="modal-ai-search" aria-haspopup="dialog">
             <div class="icon-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l1.8 5.6L19 9l-5.2 1.4L12 16l-1.8-5.6L5 9l5.2-1.4z"></path></svg>
             </div>
@@ -286,10 +289,57 @@
               <li>Structured data</li>
               <li>AI-ready content</li>
             </ul>
-          </article>
+            <span class="service-cta">View our work <span aria-hidden="true">&rarr;</span></span>
+          </button>
         </div>
       </div>
     </section>
+
+    <!-- Portfolio overlays -->
+    <dialog class="portfolio-modal" id="modal-website-dev" aria-labelledby="modal-website-dev-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close">&times;</button>
+        <span class="pill">Website Development</span>
+        <h3 id="modal-website-dev-title">Portfolio coming soon</h3>
+        <p>We're putting together case studies from recent website builds. Check back soon, or ask us directly for examples of our work.</p>
+        <a class="btn btn-outline" href="#contact">Ask about our work</a>
+      </div>
+    </dialog>
+
+    <dialog class="portfolio-modal" id="modal-app-dev" aria-labelledby="modal-app-dev-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close">&times;</button>
+        <div class="portfolio-project">
+          <div class="app-icon-badge" aria-hidden="true">JTT</div>
+          <div class="portfolio-project-body">
+            <span class="pill">App Development</span>
+            <h3 id="modal-app-dev-title">Just the Tip (JTT)</h3>
+            <p>Snap a receipt, skip the math. JTT calculates your tip and total instantly — perfect whether you're dining solo or splitting with the crew.</p>
+            <a class="btn btn-outline" href="https://apps.apple.com/us/app/just-the-tip-jtt/id6766396051" target="_blank" rel="noopener">View on the App Store</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="portfolio-modal" id="modal-seo" aria-labelledby="modal-seo-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close">&times;</button>
+        <span class="pill">Search Engine Optimization</span>
+        <h3 id="modal-seo-title">Portfolio coming soon</h3>
+        <p>We're putting together case studies from recent SEO work. Check back soon, or ask us directly for examples of our results.</p>
+        <a class="btn btn-outline" href="#contact">Ask about our work</a>
+      </div>
+    </dialog>
+
+    <dialog class="portfolio-modal" id="modal-ai-search" aria-labelledby="modal-ai-search-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close">&times;</button>
+        <span class="pill">AI Search Rankings</span>
+        <h3 id="modal-ai-search-title">Portfolio coming soon</h3>
+        <p>AEO is a new frontier, and we're building out case studies as results come in. Check back soon, or ask us directly for examples.</p>
+        <a class="btn btn-outline" href="#contact">Ask about our work</a>
+      </div>
+    </dialog>
 
     <!-- Process -->
     <section class="section section-alt" id="process" aria-labelledby="process-title">
