@@ -213,6 +213,7 @@ button.service-card {
 .portfolio-modal {
   border: 0; border-radius: var(--radius-xl); padding: 0; max-width: 560px; width: calc(100% - 48px);
   box-shadow: var(--shadow-lg); background: var(--background);
+  position: fixed; inset: 0; margin: auto;
 }
 .portfolio-modal::backdrop { background: rgba(3, 2, 19, 0.55); backdrop-filter: blur(2px); }
 .portfolio-modal[open] { animation: modal-in 0.22s var(--ease); }
