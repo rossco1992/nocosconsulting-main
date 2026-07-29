@@ -232,9 +232,8 @@ button.service-card {
 .modal-inner > p, .portfolio-project-body p { color: var(--muted-foreground); margin-bottom: 22px; }
 .portfolio-project { display: flex; gap: 22px; align-items: flex-start; }
 .app-icon-badge {
-  flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-lg); background: var(--primary);
-  color: #fff; display: grid; place-items: center; font-family: var(--font-heading); font-weight: 800;
-  font-size: 1.1rem; letter-spacing: 0.02em;
+  flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-lg);
+  object-fit: cover; box-shadow: var(--shadow-card); border: 1px solid var(--border);
 }
 .portfolio-project-body h3 { margin-top: 10px; }
 
